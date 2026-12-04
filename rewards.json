@@ -2,7 +2,7 @@
   "rewards": [
     {
       "id": "261205-0",
-      "enabled": false,
+      "enabled": true,
       "text": "호감도 쿠폰과 선물이 도착했어요 💞\n호감도의 비약이 가방에 들어갔어요.",
       "coins": 10000,
       "sun": 5,
