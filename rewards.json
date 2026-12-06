@@ -1,13 +1,13 @@
 {
   "rewards": [
     {
-      "id": "261206-3",
+      "id": "261206-4",
       "enabled": true,
       "text": "호감도 쿠폰과 선물이 도착했어요 💞\n호감도의 비약이 가방에 들어갔어요.",
-      "coins": 2222,
-      "sun": 1,
-      "moon": 0,
-      "potion": 1,
+      "coins": 1000,
+      "sun": 0,
+      "moon": 1,
+      "potion": 0,
       "from": "2026-12-06",
       "until": "2026-12-31",
       "minVersion": "3.0.30"
