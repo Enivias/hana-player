@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hana Player 개인정보 처리방침</title>
+<title>Lunaria Player (Hana Player) 개인정보 처리방침</title>
 <style>
   body{font-family:-apple-system,"Segoe UI","Malgun Gothic",sans-serif;line-height:1.75;color:#3a2a30;background:#fff7f9;margin:0}
   main{max-width:760px;margin:0 auto;padding:32px 20px 80px}
@@ -18,16 +18,20 @@
 </head>
 <body>
 <main>
-<h1>🌸 Hana Player 개인정보 처리방침</h1>
-<p class="meta">시행일: 2026년 11월 13일 · 제작: Eri</p>
+<h1>🌸 Lunaria Player 개인정보 처리방침</h1>
+<p class="meta">최초 시행일: 2026년 11월 13일 · 개정일: 2026년 12월 6일 · 제작: Eri</p>
 
-<p>Hana Player(이하 "앱")는 내 기기에서 음악을 듣는 플레이어예요. 이 문서는 앱이 어떤 정보를 다루는지, 어디에 저장하고 어디로 보내는지를 설명해요.</p>
+<p>Lunaria Player(옛 이름 Hana Player, 이하 "앱")는 내 기기에서 음악을 듣는 플레이어예요. 이 문서는 앱이 어떤 정보를 다루는지, 어디에 저장하고 어디로 보내는지를 설명해요.</p>
 
 <div class="box"><b>한눈에 보기</b>
 <ul>
-<li>제작자는 별도의 서버를 운영하지 않고, 사용자의 정보를 수집하거나 보관하지 않아요.</li>
-<li>재생목록·설정·청취 기록 등은 <b>내 기기에만</b> 저장돼요.</li>
-<li>구글 로그인은 <b>선택 기능</b>이에요. 쓰지 않으면 해당 정보는 오가지 않아요.</li>
+<li>재생목록·설정·청취 기록·생일·농장/게임 진행 등은 <b>내 기기에만</b> 저장돼요.</li>
+<li>제작자는 가입·이름·이메일 같은 <b>개인을 알아볼 수 있는 정보를 수집하지 않아요.</b> 다만 아래 두 가지는 제작자가 운영하는 서버(Supabase)와 통신해요.
+  <ul>
+  <li><b>접속자 수 표시</b>: 앱이 켜져 있는 동안 앱이 만든 <b>임의의 ID</b>를 2분마다 보내 "지금 N명 접속 중"을 계산해요.</li>
+  <li><b>랭킹 참여(선택, 기본 꺼짐)</b>: 켠 경우에만 내가 정한 닉네임·레벨·캐릭터별 사용 시간·터치 횟수를 보내요.</li>
+  </ul></li>
+<li>구글 로그인·가사 자동 검색·디스코드 표시·채팅은 <b>선택 기능</b>이에요. 쓰지 않으면 해당 정보는 오가지 않아요.</li>
 <li>광고·분석(통계) 도구는 쓰지 않아요.</li>
 </ul></div>
 
@@ -36,7 +40,9 @@
 <ul>
 <li>재생목록, 즐겨찾기, 최근 재생, 곡 정보 수정 내용, 이어 듣기 위치</li>
 <li>설정(테마, 캐릭터 선택, 효과음, 단축키 등), 내가 고른 캐릭터·배경 이미지 사본</li>
-<li>청취 기록(곡별 재생 횟수·시간) — 통계 화면과 캐릭터 대사에만 쓰여요</li>
+<li>내가 입력한 이름(캐릭터가 부를 이름), <b>내 생일(연·월·일, 연도는 비워 둘 수 있음)</b>, 날씨용 도시 선택 — 생일에 캐릭터가 축하하는 용도로만 쓰이고 서버로 보내지 않아요.</li>
+<li>호감도, 선물, 농장·게임·미션 진행과 도감 기록 같은 앱 안의 진행 상황</li>
+<li>청취 기록(곡별 재생 횟수·시간) — 통계 화면과 캐릭터 대사에 쓰이고, 랭킹을 켠 경우에만 2번 표의 요약 수치만 전송돼요</li>
 <li>저장한 가사, 지정한 커버 이미지, 앱 동작 로그(오류 확인용)</li>
 </ul>
 <p>음악 파일 자체는 복사하거나 업로드하지 않고, 파일 경로만 기억해요. 앱을 지우고 위 폴더를 삭제하면 이 정보도 모두 사라져요.</p>
@@ -52,26 +58,33 @@
 <tr><td>구글 로그인 (선택)</td><td>Google (accounts.google.com 등)</td><td>로그인 시 계정 고유값, 이메일, 이름을 받아요. 앱은 이를 내 기기에만 저장해요.</td></tr>
 <tr><td>디스코드에 지금 듣는 곡 표시 (선택)</td><td>내 PC의 Discord 앱</td><td>지금 재생 중인 곡 제목·가수를 내 PC의 디스코드로 전달해요.</td></tr>
 <tr><td>인터넷 연결 확인</td><td>일반 도메인 조회</td><td>연결 여부 확인용(내용 전송 없음)</td></tr>
+<tr><td><b>접속자 수 표시</b></td><td>제작자 서버 (Supabase, supabase.co)</td><td>앱이 만든 임의의 ID(기기·계정과 연결되지 않음). 앱이 켜져 있는 동안 2분마다 전송. 서버는 최근 접속한 ID 개수만 세어 돌려줘요.</td></tr>
+<tr><td><b>랭킹 참여</b> (선택, 기본 꺼짐)</td><td>제작자 서버 (Supabase, supabase.co)</td><td>켠 경우에만: 임의의 ID, 내가 정한 닉네임(최대 16자), 레벨, 캐릭터별 사용 시간(초)·터치 횟수. 닉네임과 순위는 다른 사용자에게도 보일 수 있어요. 끄면 더 이상 전송되지 않아요.</td></tr>
+<tr><td>날씨 표시</td><td>Open-Meteo (open-meteo.com)</td><td>내가 고른 도시의 위도·경도(현재 위치가 아니라 고른 도시 기준), IP 주소 등 일반적인 접속 정보</td></tr>
+<tr><td>채팅 (선택)</td><td>VChatCloud</td><td>내가 쓴 닉네임, 보낸 메시지, 기기 식별값. 채팅을 쓰지 않으면 전송되지 않아요.</td></tr>
+<tr><td>공지·알림 확인</td><td>GitHub (raw.githubusercontent.com, enivias.github.io)</td><td>공지 파일 요청(IP 주소 등 일반적인 접속 정보)</td></tr>
 <tr><td>제휴 배너</td><td>Google Drive 등 배너 이미지 주소</td><td>배너 이미지를 불러오는 요청(IP 주소 등)</td></tr>
 </table>
 
 <h2>3. 사용 목적</h2>
-<p>위 정보는 음악 재생, 목록 관리, 가사·인기 음악 표시, 업데이트 등 사용자가 요청한 기능을 제공하는 목적으로만 쓰여요. 광고, 프로파일링, 제3자 판매에는 쓰지 않아요.</p>
+<p>위 정보는 음악 재생, 목록 관리, 가사·인기 음악·날씨 표시, 접속자 수·랭킹 표시, 업데이트 등 사용자가 요청한 기능을 제공하는 목적으로만 쓰여요. 광고, 프로파일링, 제3자 판매에는 쓰지 않아요.</p>
 
 <h2>4. 보관과 삭제</h2>
 <ul>
 <li>내 기기의 데이터: 사용자가 직접 설정 화면에서 지우거나 앱 데이터 폴더를 삭제하면 사라져요.</li>
 <li>구글 로그인: 설정에서 로그아웃하면 앱에 저장된 계정 정보가 지워져요.</li>
+<li>서버에 보낸 랭킹 정보(임의의 ID·닉네임·수치): 랭킹을 끄면 더 보내지 않아요. 이미 보낸 정보의 삭제를 원하면 아래 문의처로 임의의 ID(앱의 계정 화면)나 닉네임을 알려 주세요.</li>
+<li>접속자 수용 임의의 ID는 "최근 접속 중인지"만 판단하는 데 쓰이며 오래 보관하지 않아요.</li>
 </ul>
 
 <h2>5. 제3자 제공·국외 이전</h2>
-<p>제작자가 사용자의 정보를 제3자에게 제공하지 않아요. 다만 2번의 외부 서비스는 해외 서버를 쓸 수 있고, 그 처리는 각 서비스의 방침을 따라요.</p>
+<p>제작자가 사용자의 정보를 제3자에게 제공하지 않아요. 제작자 서버(Supabase)는 해외에 있을 수 있어요. 2번의 다른 외부 서비스도 해외 서버를 쓸 수 있고, 그 처리는 각 서비스의 방침을 따라요.</p>
 
 <h2>6. 이용자의 권리</h2>
-<p>사용자는 언제든 앱 안에서 구글 로그인·가사 자동 검색·디스코드 표시를 끄거나 로그아웃할 수 있고, 앱을 삭제해 모든 로컬 정보를 지울 수 있어요.</p>
+<p>사용자는 언제든 앱 안에서 랭킹 참여·구글 로그인·가사 자동 검색·디스코드 표시를 끄거나 로그아웃할 수 있고, 내 생일은 설정에서 지울 수 있으며, 앱을 삭제해 모든 로컬 정보를 지울 수 있어요.</p>
 
 <h2>7. 어린이</h2>
-<p>앱은 만 14세 미만 어린이를 대상으로 정보를 수집하지 않아요.</p>
+<p>앱은 만 14세 미만 어린이를 대상으로 정보를 수집하지 않아요. 생일 등 입력 정보는 기기에만 저장돼요.</p>
 
 <h2>8. 방침 변경</h2>
 <p>내용이 바뀌면 이 페이지를 고치고 시행일을 갱신해요. 중요한 변경은 앱 업데이트 안내에 함께 알릴게요.</p>
@@ -82,7 +95,7 @@
 
 <hr>
 <h2>English summary</h2>
-<p>Hana Player is a local music player. It runs no servers of its own and does not collect or sell personal data. Playlists, settings and listening history stay on your device. Optional features contact third parties only when used: YouTube/Google (search, playback, trending, optional Google sign-in), GitHub (updates, yt-dlp download), lrclib.net (lyrics lookup, can be turned off), VChatCloud (optional chat; nickname, messages and a device identifier), and your local Discord app (optional "now playing"). No ads or analytics. Contact: GitHub Issues at github.com/Enivias/hana-player.</p>
+<p>Lunaria Player (formerly Hana Player) is a local music player. Playlists, settings, your birthday and listening history stay on your device. The developer runs a small server (Supabase) used only for (1) an online-user counter: while the app is open it sends a random app-generated ID every 2 minutes, and (2) an optional, off-by-default ranking: if you turn it on it sends a random ID, your chosen nickname, level and per-character usage time/touch counts. No name, email or birthday is collected, nothing is sold, and no ads or analytics are used. Optional features contact third parties only when used: YouTube/Google (search, playback, trending, optional Google sign-in), GitHub (updates, yt-dlp download), lrclib.net (lyrics lookup, can be turned off), VChatCloud (optional chat; nickname, messages and a device identifier), Open-Meteo (weather for the city you choose), and your local Discord app (optional "now playing"). Contact: GitHub Issues at github.com/Enivias/hana-player.</p>
 </main>
 </body>
 </html>
