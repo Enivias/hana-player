@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "presence_enabled": false,
+  "api_base_url": "",
+  "heartbeat_interval": 30,
+  "timeout_seconds": 3
+}
