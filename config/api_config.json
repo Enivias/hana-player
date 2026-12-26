@@ -1,5 +1,5 @@
 {
-  "api_base_url": "https://pdf-enabling-debut-infants.trycloudflare.com",
+  "api_base_url": "https://lunaria.playereri.workers.dev",
   "heartbeat_interval": 30,
   "presence_enabled": true,
   "schema_version": 1,
