@@ -14,25 +14,31 @@
   th{background:#fde8ee}
   .meta{color:#8a6a74;font-size:.9rem}
   .box{background:#fff;border:1px solid #f0d6dd;border-radius:12px;padding:12px 16px}
+  .adult{background:#fff0f0;border:2px solid #d9455f;border-radius:12px;padding:12px 16px;margin:14px 0;color:#7a1f30}
+  .adult b.badge{display:inline-block;background:#d9455f;color:#fff;border-radius:6px;padding:1px 9px;margin-right:6px}
 </style>
 </head>
 <body>
 <main>
 <h1>🌸 Lunaria Player 개인정보 처리방침</h1>
-<p class="meta">최초 시행일: 2026년 11월 13일 · 개정일: 2026년 12월 6일 · 제작: Eri</p>
+<p class="meta">최초 시행일: 2026년 11월 13일 · 개정일: 2026년 12월 26일 · 제작: Eri</p>
+
+<div class="adult"><b class="badge">19+</b><b>이 앱은 성인용이에요.</b> 성인 대상의 표현(선정적인 대사·이미지 등)이 포함되어 있어서 <b>만 19세 이상</b>만 이용할 수 있어요. 만 19세 미만은 설치·이용하지 말아 주세요.</div>
 
 <p>Lunaria Player(옛 이름 Hana Player, 이하 "앱")는 내 기기에서 음악을 듣는 플레이어예요. 이 문서는 앱이 어떤 정보를 다루는지, 어디에 저장하고 어디로 보내는지를 설명해요.</p>
 
 <div class="box"><b>한눈에 보기</b>
 <ul>
 <li>재생목록·설정·청취 기록·생일·농장/게임 진행 등은 <b>내 기기에만</b> 저장돼요.</li>
-<li>제작자는 가입·이름·이메일 같은 <b>개인을 알아볼 수 있는 정보를 수집하지 않아요.</b> 다만 아래 두 가지는 제작자가 운영하는 서버(Supabase)와 통신해요.
+<li>이 앱은 <b>만 19세 이상 성인용</b>이에요.</li>
+<li>제작자는 가입·이름·이메일 같은 <b>개인을 알아볼 수 있는 정보를 수집하지 않아요.</b> 다만 아래 세 가지는 제작자가 운영하는 서버와 통신해요.
   <ul>
-  <li><b>접속자 수 표시</b>: 앱이 켜져 있는 동안 앱이 만든 <b>임의의 ID</b>를 2분마다 보내 "지금 N명 접속 중"을 계산해요.</li>
+  <li><b>익명 접속 통계(기본 켜짐, 설정에서 끌 수 있음)</b>: 앱이 켜져 있는 동안 앱이 설치 때 만든 <b>익명 설치 번호(UUID)와 앱 버전만</b> 30초마다 보내 공식 홈페이지와 앱 하단의 "지금 N명 접속 중"을 계산해요.</li>
+  <li><b>접속자 수 표시(기존)</b>: 앱이 켜져 있는 동안 앱이 만든 <b>임의의 ID</b>를 5분마다 보내 접속자 수를 계산해요(Supabase).</li>
   <li><b>랭킹 참여(선택, 기본 꺼짐)</b>: 켠 경우에만 내가 정한 닉네임·레벨·캐릭터별 사용 시간·터치 횟수를 보내요.</li>
   </ul></li>
-<li>구글 로그인·가사 자동 검색·디스코드 표시·채팅은 <b>선택 기능</b>이에요. 쓰지 않으면 해당 정보는 오가지 않아요.</li>
-<li>광고·분석(통계) 도구는 쓰지 않아요.</li>
+<li>구글 로그인·가사 자동 검색·디스코드 연동·채팅은 <b>선택 기능</b>이에요. 쓰지 않으면 해당 정보는 오가지 않아요.</li>
+<li>광고 도구와 외부 분석(애널리틱스) 도구는 쓰지 않아요. 위의 접속 통계는 제작자 서버가 접속 기기 수만 세는 것이에요.</li>
 </ul></div>
 
 <h2>1. 내 기기에 저장되는 정보</h2>
@@ -56,18 +62,19 @@
 <tr><td>가사 자동 검색 (끌 수 있음)</td><td>lrclib.net</td><td>곡 제목·가수 이름(검색어)</td></tr>
 <tr><td>업데이트 확인·설치</td><td>GitHub (api.github.com, github.com)</td><td>최신 버전 정보 요청, 업데이트 파일 다운로드</td></tr>
 <tr><td>구글 로그인 (선택)</td><td>Google (accounts.google.com 등)</td><td>로그인 시 계정 고유값, 이메일, 이름을 받아요. 앱은 이를 내 기기에만 저장해요.</td></tr>
-<tr><td>디스코드에 지금 듣는 곡 표시 (선택)</td><td>내 PC의 Discord 앱</td><td>지금 재생 중인 곡 제목·가수를 내 PC의 디스코드로 전달해요.</td></tr>
+<tr><td>디스코드 연동 (선택, 설정에서 끌 수 있음)</td><td>내 PC의 Discord 앱 (Discord 서비스)</td><td>지금 재생 중인 곡 제목·가수, 재생 시간, 일시정지 여부, 그리고 내가 고른 표시 이미지(앱 로고 / 유튜브 곡의 썸네일 주소 / 현재 선택한 캐릭터 이미지 이름)를 내 PC의 디스코드로 전달해요. 디스코드 프로필에 표시되는 내용의 처리는 Discord의 방침을 따라요. 내 컴퓨터의 이미지 파일은 업로드하지 않아요.</td></tr>
 <tr><td>인터넷 연결 확인</td><td>일반 도메인 조회</td><td>연결 여부 확인용(내용 전송 없음)</td></tr>
-<tr><td><b>접속자 수 표시</b></td><td>제작자 서버 (Supabase, supabase.co)</td><td>앱이 만든 임의의 ID(기기·계정과 연결되지 않음). 앱이 켜져 있는 동안 2분마다 전송. 서버는 최근 접속한 ID 개수만 세어 돌려줘요.</td></tr>
+<tr><td><b>익명 접속 통계</b> (기본 켜짐, 설정에서 끌 수 있음)</td><td>제작자의 웹서버(Lunaria Web Studio). 서버 주소는 앱에 적혀 있지 않고 GitHub의 공개 설정 파일(raw.githubusercontent.com/Enivias/hana-player/main/config/api_config.json)에서 읽어와요.</td><td><b>익명 설치 번호(UUID)와 앱 버전만</b> 앱이 켜져 있는 동안 30초마다, 그리고 앱을 끌 때 종료 신호를 보내요(음악을 재생하지 않아도 전송). 이름·이메일·컴퓨터 이름·음악 제목·캐릭터 정보·CG 정보는 보내지 않아요. 서버는 같은 번호를 중복으로 세지 않고, 현재 접속 수·오늘 접속 수·누적 접속 기기 수만 집계해요. 접속 신호는 마지막 신호로부터 90초가 지나면 오프라인으로 처리돼요. 일반적인 접속 정보(IP 주소)는 통신 과정에서 서버에 전달될 수 있어요.</td></tr>
+<tr><td><b>접속자 수 표시</b> (기존)</td><td>제작자 서버 (Supabase, supabase.co)</td><td>앱이 만든 임의의 ID(기기·계정과 연결되지 않음). 앱이 켜져 있는 동안 5분마다 전송. 서버는 최근 접속한 ID 개수만 세어 돌려줘요.</td></tr>
 <tr><td><b>랭킹 참여</b> (선택, 기본 꺼짐)</td><td>제작자 서버 (Supabase, supabase.co)</td><td>켠 경우에만: 임의의 ID, 내가 정한 닉네임(최대 16자), 레벨, 캐릭터별 사용 시간(초)·터치 횟수. 닉네임과 순위는 다른 사용자에게도 보일 수 있어요. 끄면 더 이상 전송되지 않아요.</td></tr>
 <tr><td>날씨 표시</td><td>Open-Meteo (open-meteo.com)</td><td>내가 고른 도시의 위도·경도(현재 위치가 아니라 고른 도시 기준), IP 주소 등 일반적인 접속 정보</td></tr>
 <tr><td>채팅 (선택)</td><td>VChatCloud</td><td>내가 쓴 닉네임, 보낸 메시지, 기기 식별값. 채팅을 쓰지 않으면 전송되지 않아요.</td></tr>
-<tr><td>공지·알림 확인</td><td>GitHub (raw.githubusercontent.com, enivias.github.io)</td><td>공지 파일 요청(IP 주소 등 일반적인 접속 정보)</td></tr>
+<tr><td>공지·알림 확인, 접속 통계 설정 파일 확인</td><td>GitHub (raw.githubusercontent.com, enivias.github.io)</td><td>공지·설정 파일 요청(IP 주소 등 일반적인 접속 정보). 설정 파일은 앱을 켤 때와 5분마다 읽어요.</td></tr>
 <tr><td>제휴 배너</td><td>Google Drive 등 배너 이미지 주소</td><td>배너 이미지를 불러오는 요청(IP 주소 등)</td></tr>
 </table>
 
 <h2>3. 사용 목적</h2>
-<p>위 정보는 음악 재생, 목록 관리, 가사·인기 음악·날씨 표시, 접속자 수·랭킹 표시, 업데이트 등 사용자가 요청한 기능을 제공하는 목적으로만 쓰여요. 광고, 프로파일링, 제3자 판매에는 쓰지 않아요.</p>
+<p>위 정보는 음악 재생, 목록 관리, 가사·인기 음악·날씨 표시, 접속자 수·접속 통계·랭킹 표시, 업데이트 등 사용자가 요청한 기능을 제공하는 목적으로만 쓰여요. 광고, 프로파일링, 제3자 판매에는 쓰지 않아요.</p>
 
 <h2>4. 보관과 삭제</h2>
 <ul>
@@ -75,19 +82,20 @@
 <li>구글 로그인: 설정에서 로그아웃하면 앱에 저장된 계정 정보가 지워져요.</li>
 <li>서버에 보낸 랭킹 정보(임의의 ID·닉네임·수치): 랭킹을 끄면 더 보내지 않아요. 이미 보낸 정보의 삭제를 원하면 아래 문의처로 임의의 ID(앱의 계정 화면)나 닉네임을 알려 주세요.</li>
 <li>접속자 수용 임의의 ID는 "최근 접속 중인지"만 판단하는 데 쓰이며 오래 보관하지 않아요.</li>
+<li>익명 접속 통계: 설정에서 「익명 접속 통계 공유」를 끄면 더 이상 신호를 보내지 않고 바로 종료 신호를 보내요. 앱을 지우고 다시 설치하면 새 익명 번호가 만들어져 이전 번호와 이어지지 않아요. 서버에는 이름·이메일 같은 정보가 없어서 번호만으로 사용자를 알아볼 수 없어요. 이미 보낸 번호의 삭제를 원하면 아래 문의처로 알려 주세요.</li>
 </ul>
 
 <h2>5. 제3자 제공·국외 이전</h2>
 <p>제작자가 사용자의 정보를 제3자에게 제공하지 않아요. 제작자 서버(Supabase)는 해외에 있을 수 있어요. 2번의 다른 외부 서비스도 해외 서버를 쓸 수 있고, 그 처리는 각 서비스의 방침을 따라요.</p>
 
 <h2>6. 이용자의 권리</h2>
-<p>사용자는 언제든 앱 안에서 랭킹 참여·구글 로그인·가사 자동 검색·디스코드 표시를 끄거나 로그아웃할 수 있고, 내 생일은 설정에서 지울 수 있으며, 앱을 삭제해 모든 로컬 정보를 지울 수 있어요.</p>
+<p>사용자는 언제든 앱 안에서 익명 접속 통계 공유·랭킹 참여·구글 로그인·가사 자동 검색·디스코드 연동을 끄거나 로그아웃할 수 있고, 내 생일은 설정에서 지울 수 있으며, 앱을 삭제해 모든 로컬 정보를 지울 수 있어요.</p>
 
-<h2>7. 어린이</h2>
-<p>앱은 만 14세 미만 어린이를 대상으로 정보를 수집하지 않아요. 생일 등 입력 정보는 기기에만 저장돼요.</p>
+<h2>7. 연령 제한 (성인용 앱)</h2>
+<p>이 앱은 <b>성인용(만 19세 이상)</b> 앱이에요. 선정적인 대사·이미지 등 성인 대상의 표현이 포함되어 있어서 만 19세 미만은 이용할 수 없고, 만 19세 미만(특히 만 14세 미만)의 정보를 수집하지 않아요. 앱 안의 모든 캐릭터는 가상의 인물이며, 생일 등 입력 정보는 기기에만 저장돼요.</p>
 
 <h2>8. 방침 변경</h2>
-<p>내용이 바뀌면 이 페이지를 고치고 시행일을 갱신해요. 중요한 변경은 앱 업데이트 안내에 함께 알릴게요.</p>
+<p>내용이 바뀌면 이 페이지를 고치고 개정일을 갱신해요. 중요한 변경은 앱 업데이트 안내에 함께 알릴게요.</p>
 
 <h2>9. 문의</h2>
 <p>제작자: Eri<br>
@@ -95,7 +103,7 @@
 
 <hr>
 <h2>English summary</h2>
-<p>Lunaria Player (formerly Hana Player) is a local music player. Playlists, settings, your birthday and listening history stay on your device. The developer runs a small server (Supabase) used only for (1) an online-user counter: while the app is open it sends a random app-generated ID every 2 minutes, and (2) an optional, off-by-default ranking: if you turn it on it sends a random ID, your chosen nickname, level and per-character usage time/touch counts. No name, email or birthday is collected, nothing is sold, and no ads or analytics are used. Optional features contact third parties only when used: YouTube/Google (search, playback, trending, optional Google sign-in), GitHub (updates, yt-dlp download), lrclib.net (lyrics lookup, can be turned off), VChatCloud (optional chat; nickname, messages and a device identifier), Open-Meteo (weather for the city you choose), and your local Discord app (optional "now playing"). Contact: GitHub Issues at github.com/Enivias/hana-player.</p>
+<p><b>Adults only (19+): this app contains adult-oriented content and is intended for users aged 19 or older.</b> Lunaria Player (formerly Hana Player) is a local music player. Playlists, settings, your birthday and listening history stay on your device. The developer runs small servers used for (1) an online-user counter (Supabase): while the app is open it sends a random app-generated ID every 5 minutes, (2) an anonymous usage statistic, on by default and can be turned off in settings: while the app is open it sends only a random install UUID and the app version every 30 seconds (and a disconnect signal on exit) to the developer's web server, whose address is read from a public config file on GitHub, and (3) an optional, off-by-default ranking: if you turn it on it sends a random ID, your chosen nickname, level and per-character usage time/touch counts. No name, email or birthday is collected, nothing is sold, and no ads or analytics are used. Optional features contact third parties only when used: YouTube/Google (search, playback, trending, optional Google sign-in), GitHub (updates, yt-dlp download), lrclib.net (lyrics lookup, can be turned off), VChatCloud (optional chat; nickname, messages and a device identifier), Open-Meteo (weather for the city you choose), and your local Discord app (optional "now playing" with the song title, artist, playback time and a chosen image; nothing is uploaded from your computer). Contact: GitHub Issues at github.com/Enivias/hana-player.</p>
 </main>
 </body>
 </html>
