@@ -3,5 +3,6 @@
   "heartbeat_interval": 30,
   "presence_enabled": true,
   "schema_version": 1,
-  "timeout_seconds": 3
+  "timeout_seconds": 3,
+  "update_enabled": true
 }
