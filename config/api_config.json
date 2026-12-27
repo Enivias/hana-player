@@ -1,10 +1,10 @@
 {
   "api_base_url": "https://lunaria.playereri.workers.dev",
-  "chat_enabled": false,
-  "embed_enabled": false,
+  "chat_enabled": true,
+  "embed_enabled": true,
   "heartbeat_interval": 30,
   "presence_enabled": true,
-  "profile_enabled": false,
+  "profile_enabled": true,
   "schema_version": 1,
   "timeout_seconds": 3,
   "update_enabled": true
