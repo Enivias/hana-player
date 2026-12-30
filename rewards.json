@@ -2,7 +2,7 @@
   "rewards": [
     {
       "id": "261230-0",
-      "enabled": false,
+      "enabled": true,
       "text": "🌈 무지개석 선물이 도착했어요!\n아래 「받기」를 누르면 무지개석이 들어와요.",
       "coins": 0,
       "sun": 0,
